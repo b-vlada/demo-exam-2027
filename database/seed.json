@@ -1,0 +1,67 @@
+{
+  "collections": [
+    {
+      "name": "Order",
+      "documents": [
+        {
+          "_id": "6b067d7d488e23dece414cd8",
+          "userId": "6b0672d1488e23dece414cd5",
+          "room": "Аудитория",
+          "startDate": "2026-11-25T00:00:00.000Z",
+          "payment": "При очном посещении",
+          "status": "Завершено",
+          "createdAt": "2026-11-25T06:17:33.713Z",
+          "updatedAt": "2026-11-25T07:27:07.890Z",
+          "review": "Я в восторге!"
+        },
+        {
+          "_id": "6b06816d488e23dece414cd9",
+          "userId": "6b0672d1488e23dece414cd5",
+          "room": "Коворкинг",
+          "startDate": "2026-11-27T00:00:00.000Z",
+          "payment": "Перевод по системе СБП",
+          "status": "Завершено",
+          "createdAt": "2026-11-25T06:34:21.075Z",
+          "updatedAt": "2026-11-25T07:30:47.854Z",
+          "review": "Ура!"
+        },
+        {
+          "_id": "6b068ed8fa044a7c55cd5f02",
+          "userId": "6b0672d1488e23dece414cd5",
+          "room": "Аудитория",
+          "startDate": "2026-11-27T00:00:00.000Z",
+          "payment": "При очном посещении",
+          "status": "Завершено",
+          "createdAt": "2026-11-25T07:31:36.864Z",
+          "updatedAt": "2026-11-25T07:33:32.908Z",
+          "review": "123123"
+        }
+      ]
+    },
+    {
+      "name": "User",
+      "documents": [
+        {
+          "_id": "6520c0f7e0d1c4b8a9f00001",
+          "login": "Conf2027",
+          "password": "Demo77",
+          "fullName": "Администратор Конференции",
+          "phone": "8(900)000-00-01",
+          "email": "admin@conference.ru",
+          "createdAt": "2026-01-01T00:00:00.000Z",
+          "updatedAt": "2026-01-01T00:00:00.000Z"
+        },
+        {
+          "_id": "6b0672d1488e23dece414cd5",
+          "login": "testtest",
+          "password": "$2b$10$wWxJ76/TLGeZhmMX3LHC9OVw8pUH8IM5IelwFpXthsiDo7JxZiiTy",
+          "fullName": "А Б В",
+          "phone": "8(900)123-45-67",
+          "email": "test@test.ru",
+          "createdAt": "2026-11-25T05:32:01.005Z",
+          "updatedAt": "2026-11-25T05:32:01.005Z"
+        }
+      ]
+    }
+  ]
+}

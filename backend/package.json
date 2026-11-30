@@ -1,0 +1,21 @@
+{
+  "name": "backend",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/app.ts",
+    "seed": "tsx src/seed.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/app.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "11.4.3",
+    "bcrypt": "6.0.0",
+    "fastify": "5.12.8",
+    "mongoose": "9.12.3"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3"
+  }
+}
